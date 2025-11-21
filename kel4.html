@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Pemesanan Tiket</title>
+    <link rel="stylesheet" href="kel4.css">
+</head>
+<body>
+<table id="myTable">
+  <tr class="header">
+    <th>no</th>
+    <th>nama film</th>
+    <th>harga tiket</th>
+    <th>jam tayang </th>
+   
+  </tr>
+  <tr>
+    <td>1</td>
+    <td>KOMENG</td>
+    <td>45.000</td>
+    <td>10.00</td>
+   
+    </tr>
+  <tr>
+    <td>2</td>
+    <td>MARVEL</td>
+    <td>45.000</td>
+    <td>12.10</td>
+    
+  </tr>
+  
+  <tr>
+    <td>3</td>
+    <td>AVATAR</td>
+    <td>45.000</td>
+    <td>14.10</td>
+   
+  <tr>
+    <td>4</td>
+    <td>AWAYDAYS</td>
+    <td>45.000</td>
+    <td>16.10</td>
+
+    <tr>
+    <td>5</td>
+    <td>JANJI PALSU</td>
+    <td>100.000</td>
+    <td>18.00</td>
+    </tr>
+   
+
+  
+</table>
+
+<div class="card">
+        <h2>Pemesanan Tiket Bioskop</h2>
+
+        <!-- Pilihan Film -->
+        <label>Pilih Film:</label>
+        <select id="pilihFilm"></select>
+
+        <!-- Input jumlah tiket -->
+        <label>Jumlah Tiket:</label>
+        <input type="number" id="jumlahTiket" min="1" placeholder="Masukkan jumlah...">
+
+        <button onclick="pesanTiket()">Pesan Tiket</button>
+
+        <div id="output" class="hasil"></div>
+    </div>
+
+<script src="kel4.js"></script>
+</body>
+</html>
